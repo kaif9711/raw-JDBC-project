@@ -135,3 +135,31 @@ Never commit passwords, API keys, or other secrets to GitHub. Keep `application.
 ## Learning outcome
 
 This project builds a strong foundation in how Java applications communicate with databases at a lower level before moving to higher-level tools such as Spring Data JPA and Hibernate.
+
+## Things Covered
+
+- **Connect Java to MySQL using JDBC:** JDBC allows a Java application to communicate with and send SQL commands to MySQL.
+
+- **DriverManager:** Creates a connection to the database using the URL, username, and password.
+
+- **Connection:** Represents the active link between the Java application and MySQL.
+
+- **PreparedStatement:** Executes parameterized SQL queries safely using `?` placeholders.
+
+- **ResultSet:** Stores rows returned from a `SELECT` query.
+
+- **CRUD operations:**
+  - Create: `INSERT`
+  - Read: `SELECT`
+  - Update: `UPDATE`
+  - Delete: `DELETE`
+
+- **Map rows into Student objects:** `mapRow()` reads database columns from `ResultSet` and places them into a `Student` object.
+
+- **Try-with-resources:** Automatically closes connections, statements, and result sets after use.
+
+- **SQLException handling:** `try-catch` handles database errors such as invalid SQL, wrong credentials, or connection failure.
+
+- **`application.properties`:** Stores database configuration such as URL, username, and password.
+
+- **CommandLineRunner:** Runs repository code automatically after Spring Boot starts.
